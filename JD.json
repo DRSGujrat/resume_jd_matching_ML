@@ -1,0 +1,144 @@
+{
+    "role": "Backend Software Engineer",
+    "must_have": [
+        {
+            "name": "Python",
+            "mandatory": true,
+            "weight": 1.5
+        },
+        {
+            "name": "FastAPI",
+            "mandatory": false,
+            "weight": 1.3,
+            "alternatives": [
+                "Django",
+                "Flask"
+            ],
+            "related": [
+                "Node.js",
+                "Express",
+                "Spring Boot"
+            ]
+        },
+        {
+            "name": "REST API",
+            "mandatory": false,
+            "weight": 1.2,
+            "alternatives": [
+                "REST",
+                "RESTful",
+                "RESTful API",
+                "RESTful APIs",
+                "REST APIs"
+            ],
+            "related": [
+                "GraphQL",
+                "gRPC",
+                "API",
+                "APIs",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "Express"
+            ]
+        },
+        {
+            "name": "PostgreSQL",
+            "mandatory": false,
+            "weight": 1.2,
+            "alternatives": [
+                "Postgres",
+                "PSQL"
+            ],
+            "related": [
+                "MySQL",
+                "SQL",
+                "SQLite",
+                "MongoDB",
+                "SQL Server",
+                "Oracle"
+            ]
+        }
+    ],
+    "preferred": [
+        "Kubernetes",
+        "Microservices",
+        "CI/CD",
+        "System Design",
+        "gRPC",
+        "GraphQL",
+        "Elasticsearch",
+        "Terraform",
+        "Observability",
+        "Linux"
+    ],
+    "responsibilities": [
+        "Design, develop, and maintain scalable, fault-tolerant, and low-latency backend services and APIs.",
+        "Architect relational and NoSQL database schemas, write optimized queries, and manage migrations and indexing strategies.",
+        "Implement distributed caching layers, asynchronous workers, and event-driven pipelines using message brokers.",
+        "Build robust authentication, role-based access control (RBAC), rate limiting, and API security mechanisms.",
+        "Integrate third-party APIs, payment gateways, webhooks, and external data providers reliably with proper retry and idempotency handling.",
+        "Write comprehensive unit, integration, and load tests to ensure high service reliability and prevent regressions.",
+        "Containerize microservices, configure CI/CD pipelines, and manage deployments across cloud environments.",
+        "Monitor system health, analyze logs and distributed traces, and resolve production bottlenecks and memory or concurrency issues.",
+        "Collaborate with frontend engineers, DevOps, and product managers on API contracts, data models, and system architecture."
+    ],
+    "experience": {
+        "min_years": 0,
+        "max_years": 12,
+        "internships_count": true
+    },
+    "education": {
+        "fields": [
+            "computer science",
+            "computer engineering",
+            "information technology",
+            "software engineering",
+            "electronics and communication"
+        ],
+        "equivalent_experience": true
+    },
+    "synonyms": [
+        [
+            "message queues",
+            "rabbitmq",
+            "kafka",
+            "bullmq",
+            "celery",
+            "sqs",
+            "event-driven"
+        ],
+        [
+            "automated testing",
+            "unit testing",
+            "integration testing",
+            "pytest",
+            "jest",
+            "junit",
+            "tdd"
+        ],
+        [
+            "authentication",
+            "jwt",
+            "oauth",
+            "oauth 2.0",
+            "rbac",
+            "authorization"
+        ],
+        [
+            "observability",
+            "prometheus",
+            "grafana",
+            "datadog",
+            "opentelemetry",
+            "logging"
+        ],
+        [
+            "ci/cd",
+            "github actions",
+            "gitlab ci",
+            "jenkins",
+            "continuous integration"
+        ]
+    ]
+}

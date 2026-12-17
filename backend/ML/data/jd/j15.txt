@@ -1,4 +1,0 @@
-Looking for a candidate to apply machine learning across multiple domains.
-Responsibilities include data analysis, feature engineering, and model building.
-Strong problem-solving skills and Python experience required.
-Ability to work with diverse datasets preferred.

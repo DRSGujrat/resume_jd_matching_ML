@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+resume_jd_matching_ML/
+models/
